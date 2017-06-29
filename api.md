@@ -1,5 +1,5 @@
 #### Description: API Command
-Manages Predix Mobile api configuration.
+Sets or views the targeted Predix Mobile server api.
 
 **COMMAND:** `index-api [api] [options]`
 
