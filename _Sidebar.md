@@ -4,3 +4,4 @@
 **Commands**
 * [[api]]
 * [[auth]]
+* [[workspace]]
