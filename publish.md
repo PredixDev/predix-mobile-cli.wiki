@@ -2,9 +2,9 @@
 
 Deploy a pm-webapp.
 
-**COMMAND**: `Usage: index-publish [webapp-manifest] [options]`
+**COMMAND**: `index-publish [webapp-manifest] [options]`
 
-This command will push your web application into your Predix Mobile backend.
+This command will upload your web application into your Predix Mobile backend.
 
 ```
 Options:
