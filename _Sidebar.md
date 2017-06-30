@@ -6,3 +6,4 @@
 * [[auth]]
 * [[workspace]]
 * [[import]]
+* [[data-delete]]
