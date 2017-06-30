@@ -3,3 +3,4 @@
 
 **Commands**
 * [[api]]
+* [[auth]]
