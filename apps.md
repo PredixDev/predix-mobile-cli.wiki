@@ -1,10 +1,10 @@
 #### Description: Apps Command
 
-List apps in the database.
+Lists apps in the database.
 
 **COMMAND**: `index-apps [options]`
 
-Shows applications that are defined in your Predix Mobile backend.
+Prints all deployed applications that are defined in your Predix Mobile backend.
 
 ```
   Examples:
