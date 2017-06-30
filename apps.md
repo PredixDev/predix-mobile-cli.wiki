@@ -4,6 +4,8 @@ List apps in the database.
 
 **COMMAND**: `index-apps [options]`
 
+Shows applications that are defined in your Predix Mobile backend.
+
 ```
   Examples:
 	pm apps
