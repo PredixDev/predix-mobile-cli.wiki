@@ -1,7 +1,7 @@
 #### Description: Auth Command
 Authenticates a Predix Mobile user non-interactively
 
-**COMMAND:** `index-auth <username> <password>`
+**COMMAND:** `index-auth [options] <username> <password>`
 
 When a valid username and password is provided to the `auth` command, the user will be authenticated against the currently set Predix Mobile API endpoint.
 
