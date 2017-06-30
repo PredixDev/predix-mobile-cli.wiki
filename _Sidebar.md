@@ -8,3 +8,4 @@
 * [[import]]
 * [[data-delete]]
 * [[publish]]
+* [[define]]
