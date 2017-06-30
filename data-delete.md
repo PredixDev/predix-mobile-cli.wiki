@@ -2,7 +2,7 @@
 
 Delete documents from Mobile Service.
 
-**COMMAND**: `Usage: index-data-delete [options] <file ...>`
+**COMMAND**: `index-data-delete [options] <file ...>`
 
 ```
 Examples:
