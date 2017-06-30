@@ -7,3 +7,4 @@
 * [[workspace]]
 * [[import]]
 * [[data-delete]]
+* [[publish]]
