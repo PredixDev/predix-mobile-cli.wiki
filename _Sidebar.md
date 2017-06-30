@@ -9,3 +9,4 @@
 * [[data-delete]]
 * [[publish]]
 * [[define]]
+* [[apps]]
