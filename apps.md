@@ -5,7 +5,6 @@ List apps in the database.
 **COMMAND**: `index-apps [options]`
 
 ```
-
   Examples:
 	pm apps
 	pm apps -w
