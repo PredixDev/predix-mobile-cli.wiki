@@ -4,7 +4,7 @@ List web apps in the database.
 
 **COMMAND**: `index-webapps [options]`
 
-Shows all deployed web applications that are in your Predix Mobile backend.
+Prints all deployed web applications that are in your Predix Mobile backend.
 
 ```
   Examples:
