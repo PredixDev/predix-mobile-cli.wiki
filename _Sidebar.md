@@ -12,3 +12,4 @@
 * [[apps]]
 * [[webapps]]
 * [[grant]]
+* [[revoke]]
