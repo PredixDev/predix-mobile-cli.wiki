@@ -15,3 +15,4 @@
 * [[revoke]]
 * [[channels]]
 * [[oauth-token]]
+* [[add-route]]
