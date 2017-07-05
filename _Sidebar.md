@@ -19,3 +19,4 @@
 * [[remove-route]]
 * [[routes]]
 * [[logs]]
+* [[version]]
