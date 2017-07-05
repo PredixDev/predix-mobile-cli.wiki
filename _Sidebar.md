@@ -16,3 +16,4 @@
 * [[channels]]
 * [[oauth-token]]
 * [[add-route]]
+* [[remove-route]]
