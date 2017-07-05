@@ -2,8 +2,12 @@
 Grant a user access to a pm-app
 
 **COMMAND:** 
-  `index-grant <app-name@app-version> [options]`, or 
-  `index-grant <path to app.json>, or <path to folder containing app.json>`
+```
+
+  index-grant <app-name@app-version> [options], 
+  index-grant <path to app.json>, or 
+  index-grant <path to folder containing app.json>
+```
 
 ```
 OPTIONS:
