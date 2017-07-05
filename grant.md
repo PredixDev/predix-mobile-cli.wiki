@@ -1,7 +1,10 @@
 #### Description: Grant Command
 Grant a user access to a pm-app
 
-**COMMAND:** `index-grant <app-name@app-version>, or <path to app.json>, or <path to folder containing app.json> [options]`
+**COMMAND:** 
+`index-grant <app-name@app-version> [options]`, or 
+`index-grant <path to app.json> [options]`, or 
+`index-grant <path to folder containing app.json> [options]`
 
 ```
 OPTIONS:
