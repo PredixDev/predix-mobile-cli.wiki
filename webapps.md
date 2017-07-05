@@ -8,7 +8,7 @@ Prints all deployed web applications that are in your Predix Mobile backend.
 
 ```
   Examples:
-	pm webapps
+	$ pm webapps
 ```
 
 ```
