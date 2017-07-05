@@ -17,3 +17,4 @@
 * [[oauth-token]]
 * [[add-route]]
 * [[remove-route]]
+* [[routes]]
