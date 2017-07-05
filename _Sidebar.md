@@ -18,3 +18,4 @@
 * [[add-route]]
 * [[remove-route]]
 * [[routes]]
+* [[logs]]
