@@ -14,3 +14,4 @@
 * [[grant]]
 * [[revoke]]
 * [[channels]]
+* [[oauth-token]]
