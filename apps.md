@@ -8,8 +8,8 @@ Prints all deployed applications that are defined in your Predix Mobile backend.
 
 ```
   Examples:
-	pm apps
-	pm apps -w
+	$ pm apps
+	$ pm apps -w
 ```
 
 ```
