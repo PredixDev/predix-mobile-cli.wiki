@@ -5,11 +5,13 @@ List logs for a specified service and log type.
 **COMMAND**: `index-logs [options] <service-name> <log-type>`
 
 ```
-Retrieve access logs of client-gateway service:
-    $ pm logs client-gateway access
+Examples:
 
-Retrieve error logs of client-gateway service:
-    $ pm logs client-gateway error
+  Retrieve access logs of client-gateway service:
+      $ pm logs client-gateway access
+
+  Retrieve error logs of client-gateway service:
+      $ pm logs client-gateway error
 ```
 
 ```
