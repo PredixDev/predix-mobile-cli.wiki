@@ -21,3 +21,6 @@
 * [[logs]]
 * [[version]]
 * [[help]]
+
+**Scripts**
+*[[pm_setup.sh]]
