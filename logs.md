@@ -7,7 +7,8 @@ List logs for a specified service and log type.
 ```
 Retrieve access logs of client-gateway service:
     $ pm logs client-gateway access
-    Retrieve error logs of client-gateway service:
+
+Retrieve error logs of client-gateway service:
     $ pm logs client-gateway error
 ```
 
