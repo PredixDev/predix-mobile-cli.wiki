@@ -20,3 +20,4 @@
 * [[routes]]
 * [[logs]]
 * [[version]]
+* [[help]]
