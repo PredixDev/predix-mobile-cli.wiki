@@ -23,4 +23,4 @@
 * [[help]]
 
 **Scripts**
-*[[pm_setup.sh]]
+* [[pm_setup.sh]]
