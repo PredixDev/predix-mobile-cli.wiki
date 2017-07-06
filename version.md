@@ -4,7 +4,7 @@ Sync Gateway version used.
 
 **COMMAND**: `index-version [options] <file ...>`
 
-
+Shows the current predix mobile cli version being used.
 ```
 Examples:
     $ pm version
