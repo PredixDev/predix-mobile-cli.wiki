@@ -3,4 +3,4 @@ Prior to running the script, please make sure you have done the following:
 
 * cf is installed
 * uaac is installed
-* $cf login -a https://api.system.aws-usw02-pr.ice.predix.io/
+* execute this command: `cf login -a https://api.system.aws-usw02-pr.ice.predix.io/` in the terminal
