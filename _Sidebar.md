@@ -24,3 +24,4 @@
 
 **Scripts**
 * [[pm_setup.sh]]
+* [[pm-configure-uaa.sh]]
