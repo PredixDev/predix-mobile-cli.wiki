@@ -13,6 +13,7 @@
 * [[webapps]]
 * [[grant]]
 * [[revoke]]
+* [[role]]
 * [[channels]]
 * [[oauth-token]]
 * [[add-route]]
