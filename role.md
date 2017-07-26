@@ -1,6 +1,6 @@
 #### Description: role Command
 
-Define a user role.
+Assign a role to a user.
 
 **COMMAND**: `index-role [options] <file ...>`
 
@@ -34,5 +34,5 @@ Options:
     -p, --purge                   Purge roles. App definition file will be ignored.
     -l, --list                    List all roles. App definition file will be ignored.
     -f, --format                  Format output in a tabular form.
-     --skip-ssl-validation         Ignore TLS certificate validation errors.
+    --skip-ssl-validation         Ignore TLS certificate validation errors.
 ```
