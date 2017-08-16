@@ -12,6 +12,7 @@
 * [[grant]]
 * [[help]]
 * [[import]]
+* [[invalidate-session]]
 * [[logs]]
 * [[publish]]
 * [[oauth-token]]
